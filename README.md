@@ -20,3 +20,7 @@ Partitioned Parquet Storage (50% session sub-sampling on train, tail-15 truncati
                     │
                     ▼
         Submission Generator (submission.csv: top-20 aids for clicks, carts, orders)
+
+<img width="1344" height="756" alt="Architecture" src="https://github.com/user-attachments/assets/3bbd8141-1303-4ccd-9a11-238b49dec7f4" />
+
+
